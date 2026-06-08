@@ -1,0 +1,11 @@
+EngineTemp,FuelLevel,Altitude,FlightStatus
+85,60,12000,Cruise
+95,80,5000,Takeoff
+110,40,9000,Cruise
+130,70,10000,Cruise
+90,120,8000,Landing
+75,50,-500,Takeoff
+100,65,7000,Landing
+88,55,6000,Cruise
+140,90,11000,Cruise
+92,45,3000,Takeoff

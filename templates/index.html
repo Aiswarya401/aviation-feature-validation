@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Aircraft Feature Validation Pipeline</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>✈️ Aircraft Feature Validation Pipeline</h1>
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <h3>Total Records</h3>
+            <p>{{ total_records }}</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Valid Records</h3>
+            <p>{{ valid_records }}</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Invalid Records</h3>
+            <p>{{ invalid_records }}</p>
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Validation Results</h2>
+
+        {% for error in errors %}
+
+        <div class="error">
+            ❌ {{ error }}
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+</body>
+</html>
